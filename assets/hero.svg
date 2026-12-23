@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Nguyen Tuan Anh — Full-Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1219"/>
+      <stop offset="55%" stop-color="#101B26"/>
+      <stop offset="100%" stop-color="#0D222B"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#2DD4BF" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E3142" stroke-width="0.6" stroke-opacity="0.5"/>
+    </pattern>
+    <style>
+      .name { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F1F5F9; letter-spacing: 0.6px; }
+      .role { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #5EEAD4; letter-spacing: 0.4px; }
+      .sub { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94A3B8; }
+      .mono { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94A3B8; letter-spacing: 0.5px; }
+      .statVal { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #F8FAFC; }
+      .statLbl { font: 400 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94A3B8; }
+      .pill { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #CCFBF1; }
+      .pulse { animation: pulseAnim 2.4s ease-in-out infinite; transform-origin: 48px 40px; }
+      .scan { animation: scanAnim 5.5s ease-in-out infinite; }
+      .fade1 { animation: fadeUp 0.7s ease-out both; }
+      .fade2 { animation: fadeUp 0.9s ease-out both; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(1.45); }
+      }
+      @keyframes scanAnim {
+        0% { transform: translateX(-220px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(900px); opacity: 0; }
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="0.5" y="0.5" width="899" height="239" rx="14" fill="url(#bg)" stroke="#1E3445" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="238" rx="13" fill="url(#grid)"/>
+  <ellipse cx="760" cy="40" rx="220" ry="120" fill="url(#glow)"/>
+
+  <!-- Animated Top Accent Line -->
+  <rect x="0" y="0" width="900" height="2" fill="url(#accentLine)"/>
+  <rect class="scan" x="0" y="0" width="220" height="2" fill="#5EEAD4" opacity="0.85"/>
+
+  <!-- Status Header -->
+  <circle class="pulse" cx="48" cy="40" r="4" fill="#2DD4BF"/>
+  <circle cx="48" cy="40" r="2.5" fill="#5EEAD4"/>
+  <text x="62" y="44" class="mono">AVAILABLE FOR WORK  ·  DA NANG, VIETNAM  ·  REMOTE / ON-SITE</text>
+
+  <!-- Primary Identity -->
+  <g class="fade1">
+    <text x="44" y="92" class="name">NGUYEN TUAN ANH</text>
+    <text x="44" y="118" class="role">Full-Stack Software Engineer  ·  Backend, PostgreSQL &amp; AI Systems</text>
+    <text x="44" y="140" class="sub">Building reliable REST APIs, concurrent PostgreSQL workflows, Next.js interfaces, and evaluated AI pipelines.</text>
+  </g>
+
+  <!-- Right-side Stack Pills -->
+  <g transform="translate(656, 56)">
+    <rect x="0" y="0" width="96" height="24" rx="6" fill="#132936" stroke="#1E4A5A"/>
+    <text x="48" y="16" text-anchor="middle" class="pill">TypeScript</text>
+    <rect x="104" y="0" width="96" height="24" rx="6" fill="#132936" stroke="#1E4A5A"/>
+    <text x="152" y="16" text-anchor="middle" class="pill">Node / NestJS</text>
+
+    <rect x="0" y="32" width="96" height="24" rx="6" fill="#132936" stroke="#1E4A5A"/>
+    <text x="48" y="48" text-anchor="middle" class="pill">PostgreSQL</text>
+    <rect x="104" y="32" width="96" height="24" rx="6" fill="#132936" stroke="#1E4A5A"/>
+    <text x="152" y="48" text-anchor="middle" class="pill">Next.js / React</text>
+
+    <rect x="0" y="64" width="96" height="24" rx="6" fill="#132936" stroke="#1E4A5A"/>
+    <text x="48" y="80" text-anchor="middle" class="pill">Python / AI</text>
+    <rect x="104" y="64" width="96" height="24" rx="6" fill="#132936" stroke="#1E4A5A"/>
+    <text x="152" y="80" text-anchor="middle" class="pill">Docker / CI</text>
+  </g>
+
+  <!-- Bottom Metrics Strip -->
+  <g class="fade2" transform="translate(44, 168)">
+    <rect x="0" y="0" width="192" height="50" rx="8" fill="#0F1C27" stroke="#1D3344"/>
+    <text x="14" y="22" class="statVal">2.19 MB → 708 KB</text>
+    <text x="14" y="39" class="statLbl">Dashboard JS Transfer Cut</text>
+
+    <rect x="206" y="0" width="192" height="50" rx="8" fill="#0F1C27" stroke="#1D3344"/>
+    <text x="220" y="22" class="statVal">72.1% → 82.4%</text>
+    <text x="220" y="39" class="statLbl">20-Repo AI Eval Accuracy</text>
+
+    <rect x="412" y="0" width="192" height="50" rx="8" fill="#0F1C27" stroke="#1D3344"/>
+    <text x="426" y="22" class="statVal">100% (42/42)</text>
+    <text x="426" y="39" class="statLbl">Verified Code-Citation Faithfulness</text>
+
+    <rect x="618" y="0" width="194" height="50" rx="8" fill="#0F1C27" stroke="#1D3344"/>
+    <text x="632" y="22" class="statVal">600+ Specs (&lt;4s)</text>
+    <text x="632" y="39" class="statLbl">Isolated Backend Unit Tests</text>
+  </g>
+</svg>
